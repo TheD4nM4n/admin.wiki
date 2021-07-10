@@ -10,7 +10,9 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 2. Create a new application, and give it a name.
 3. Go to the Bot section of your application's settings.
 4. Click _Add Bot_, and click _Yes, do it!_.
+
 **NOTE: Discord will attempt to make a bot user with the same name as your application. If you get a `Too many users have this username` error, you may have to change your application name to something else, then try again.**
+
 5. (OPTIONAL) Change your bot user's name, if you would like to, as well as it's profile picture.
 6. Turn on **Presence Intent** and **Server Members Intent**. These are required!
 7. Go to the OAuth2 section of your application's settings.
