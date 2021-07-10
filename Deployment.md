@@ -1,6 +1,9 @@
 # Deploying Admin
 On this page, you will learn how to deploy Admin yourself, for full control over the bot. There is only one official way to deploy Admin, and that is through [Docker](https://docker.com). However, you will find instructions on this page on how to host Admin through a virtual environment directly on the host machine. If you didn't understand any of that last sentence, Docker is probably for you.
 
+
+***
+
 ## Prerequisite: Setting up a bot user
 
 1. Go to Discord's [Developer Console](https://discord.com/developers) and sign in if you aren't already.
@@ -17,6 +20,8 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 11. In the dropdown titled _Select a server_, select the server you would like your bot to join, and click _Continue_.
 12. Complete the Captcha, if necessary.
 13. Done! Follow the methods below to deploy Admin.
+
+***
 
 ## Method 1: Docker
 1. Install Docker from [here](https://docs.docker.com/get-docker/).
