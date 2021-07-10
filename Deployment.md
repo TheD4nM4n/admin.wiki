@@ -37,3 +37,10 @@ Starting an instance of Admin is very simple. In the same terminal you tested yo
 ```
 docker run -d -e TOKEN=token --name admin thed4nm4n/admin
 ```
+Let's take a closer look at what this command is actually doing!
+* `docker`: denotes what program we will be asking to do something (in this case, Docker).
+* `run`: tells Docker what it is going to do (run something).
+* `-d`: tells Docker to run the image in _detached_ mode, which means it won't shut down if you close your terminal window.
+* `-e TOKEN=token`: this denotes an _environment variable_, a piece of information exposed to our program when it is ran. In this case, we are exposing the TOKEN variable to our program, with the value we set after the equals sign.
+* `--name admin`: this sets the name of the container that will be created by this command, for easy manipulation later.
+* `thed4nm4n/admin`: this tells Docker what image to run. to learn more about images, visit the [Docker overview](https://docs.docker.com/get-started/overview/#:~:text=An%20image%20is,other%20virtualization%20technologies.).
