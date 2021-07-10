@@ -23,8 +23,6 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 12. Complete the Captcha, if necessary.
 13. Done! Follow the methods below to deploy Admin.
 
-***
-
 ## Method 1: Docker
 1. Install Docker from [here](https://docs.docker.com/get-docker/).
 2. Test your docker install.
