@@ -1,0 +1,27 @@
+# Deploying Admin
+On this page, you will learn how to deploy Admin yourself, for full control over the bot. There is only one official way to deploy Admin, and that is through [Docker](https://docker.com). However, you will find instructions on this page on how to host Admin through a virtual environment directly on the host machine. If you didn't understand any of that last sentence, Docker is probably for you.
+
+## Prerequisite: Setting up a bot user
+
+1. Go to Discord's [Developer Console](https://discord.com/developers) and sign in if you aren't already.
+2. Create a new application, and give it a name.
+3. Go to the Bot section of your application's settings.
+4. Click _Add Bot_, and click _Yes, do it!_.
+**NOTE: Discord will attempt to make a bot user with the same name as your application. If you get a `Too many users have this username` error, you may have to change your application name to something else, then try again.**
+5. (OPTIONAL) Change your bot user's name, if you would like to, as well as it's profile picture.
+6. Turn on **Presence Intent** and **Server Members Intent**. These are required!
+7. Go to the OAuth2 section of your application's settings.
+8. Click _bot_ within the _Scopes_ box.
+9. In the new _Bot Permissions_ box below _Scopes_, check _Administrator_.
+10. Open the URL in the _Scopes_ box in a new tab.
+11. In the dropdown titled _Select a server_, select the server you would like your bot to join, and click _Continue_.
+12. Complete the Captcha, if necessary.
+13. Done! Follow the methods below to deploy Admin.
+
+## Method 1: Docker
+1. Install Docker from [here](https://docs.docker.com/get-docker/).
+2. Test your docker install.
+  * In a terminal, as an Administrator (Windows) or as someone with root privileges (Linux/macOS), run `docker run hello-world`. If this completes correctly, your Docker installation is ready for the next steps.
+
+### Using `docker run`
+Starting an instance of Admin is very simple. 
