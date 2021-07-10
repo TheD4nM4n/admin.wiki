@@ -21,7 +21,7 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 ## Method 1: Docker
 1. Install Docker from [here](https://docs.docker.com/get-docker/).
 2. Test your docker install.
-  * In a terminal, as an Administrator (Windows) or as someone with root privileges (Linux/macOS), run `docker run hello-world`. If this completes correctly, your Docker installation is ready for the next steps.
+* In a terminal, as an Administrator (Windows) or as someone with root privileges (Linux/macOS), run `docker run hello-world`. If this completes correctly, your Docker installation is ready for the next steps.
 
 ### Using `docker run`
 Starting an instance of Admin is very simple. 
