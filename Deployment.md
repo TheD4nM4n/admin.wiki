@@ -29,4 +29,7 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 * In a terminal, as an Administrator (Windows) or as someone with root privileges (Linux/macOS), run `docker run hello-world`. If this completes correctly, your Docker installation is ready for the next steps.
 
 ### Using `docker run`
-Starting an instance of Admin is very simple. 
+Starting an instance of Admin is very simple. In the same terminal you tested your Docker installation in, simply run the following command, replacing *token* with the token you saved earlier in this tutorial:
+```
+docker run -d -e TOKEN=token --name admin thed4nm4n/admin
+```
