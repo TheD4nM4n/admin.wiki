@@ -9,3 +9,4 @@ All examples below use the default command prefix, the dash (-). If you've defin
 | ----------- | ----------- | ------------------------------------------------------------------------------------------ | --- |
 | game        | Title  | Searches for a game, and displays the first result. Uses results from [RAWG](https://rawg.io). **REQUIRES RAWG KEY.** | -game halo |
 | anime       | Title | Searches for an anime, and displays information about the first result. Uses results from [Anilist](https://anilist.co).| -anime naruto |
+| manga       | Title | Searches for a manga, and displays information about the first result. Uses results from [Anilist](https://anilist.co).| -manga cowa |
