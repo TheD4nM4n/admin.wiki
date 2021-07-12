@@ -1,0 +1,1 @@
+Follow development on here, or in the [Official Admin Discord server](https://discord.gg/y5X4bXfn43)! Follow me on [Instagram](https://instagram.com/thed4nm4n) and [Twitter](https://twitter/the_d4n_m4n)!
