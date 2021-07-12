@@ -4,6 +4,6 @@ Commands are how you interact with Admin. Admin includes multiple modules, each 
 **NOTE: The below table does not include administrative commands, like the `config` command. For administrative commands, visit our [Administrative Commands](https://github.com/TheD4nM4n/admin) page.**
 
 | Command     | Arguments   | Description | Example Usage |
-| ----------- | ----------- | --------------------------------------------------------------------------------------------------------------------- |
+| ----------- | ----------- | --------------------------------------------------------------------------------------------------------------------- | --- |
 | game        | Game Title  | Searches for a game, and displays information the first result. Uses results from [RAWG](https://rawg.io). **REQUIRES RAWG KEY.** | game minecraft |
 | anime       | Anime Title | Searches for an anime, and displays information about the first result. Uses results from [Anilist](https://anilist.co).|
