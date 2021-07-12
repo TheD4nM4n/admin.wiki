@@ -3,6 +3,8 @@ Commands are how you interact with Admin. Admin includes multiple modules, each 
 
 **NOTE: The below table does not include administrative commands, like the `config` command. For administrative commands, visit our [Administrative Commands](https://github.com/TheD4nM4n/admin) page.**
 
+All examples below use the default command prefix, the dash (-). If you've defined a different prefix, replace the dash with your prefix.
+
 | Command     | Arguments   | Description | Example Usage |
 | ----------- | ----------- | ------------------------------------------------------------------------------------------ | --- |
 | game        | Title  | Searches for a game, and displays the first result. Uses results from [RAWG](https://rawg.io). **REQUIRES RAWG KEY.** | game halo |
