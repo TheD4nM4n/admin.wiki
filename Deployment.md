@@ -24,7 +24,7 @@ On this page, you will learn how to deploy Admin yourself, for full control over
 13. Go back to the Bot section of your application's settings.
 14. Click *Copy* under the *Token* section, and save this token for later.
 
-**WARNING: DO NOT SHARE THIS TOKEN WITH ANYONE! This token provides UNREISTRICTED ACCESS to your bot user and, since we gave your bot user administator privileges in the earlier steps, people with your token can abuse it to ban people, delete messages and channels, and more. Keep it safe.**
+**WARNING: DO NOT SHARE THIS TOKEN WITH ANYONE! This token provides UNREISTRICTED ACCESS to your bot user and, since we gave your bot user administator privileges in the earlier steps, people with your token can abuse it to ban people, delete messages and channels, and more. Keep it safe. If the token does become compromised, you can use the *Regenerate* button beside the *Copy* button to void your old token and create a new one. You will need to create a new Admin container with the new token.**
 
 15. Done! Follow the methods below to deploy Admin.
 
