@@ -5,5 +5,5 @@ Commands are how you interact with Admin. Admin includes multiple modules, each 
 
 | Command     | Arguments   | Description | Example Usage |
 | ----------- | ----------- | ------------------------------------------------------------------------------------------ | --- |
-| game        | Game Title  | Searches for a game, and displays the first result. Uses results from [RAWG](https://rawg.io). **REQUIRES RAWG KEY.** | game minecraft |
-| anime       | Anime Title | Searches for an anime, and displays information about the first result. Uses results from [Anilist](https://anilist.co).|
+| game        | Title  | Searches for a game, and displays the first result. Uses results from [RAWG](https://rawg.io). **REQUIRES RAWG KEY.** | game minecraft |
+| anime       | Title | Searches for an anime, and displays information about the first result. Uses results from [Anilist](https://anilist.co).|
