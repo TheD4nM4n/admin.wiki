@@ -1,5 +1,5 @@
 # Deploying Admin
-On this page, you will learn how to deploy Admin yourself, for full control over the bot. There is only one official way to deploy Admin, and that is through [Docker](https://docker.com). However, you will find instructions on this page on how to host Admin through a virtual environment directly on the host machine. If you didn't understand any of that last sentence, Docker is probably for you.
+On this page, you will learn how to deploy Admin yourself, for full control over the bot. There is only one official way to deploy Admin, and that is through [Docker](https://docker.com).
 
 
 ***
